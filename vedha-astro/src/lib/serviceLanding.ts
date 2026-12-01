@@ -3651,4 +3651,309 @@ const customLandings: Record<string, Partial<ServiceLandingContent>> = {
       "Vedha",
     ],
   },
+  "custom-crm-development": {
+    seoTitle: "Custom CRM Development Company UAE | Build with Vedha",
+    seoDescription:
+      "Looking for a custom CRM development company in UAE? Explore Vedha's solutions for sales pipelines, customer management, automation and business integrations.",
+    h1: "Custom CRM Development Company in Dubai, UAE",
+    lede: "Build a CRM system that works around your business, not the other way around. Vedha is a custom CRM development company in the UAE, helping organisations create tailored platforms to manage customer relationships, streamline sales processes and connect business operations.",
+    summary:
+      "Custom CRM solutions for better lead management, sales automation and reporting.",
+    whyHeading: "What Is Custom CRM Development?",
+    whyImportant: [
+      "Leads in spreadsheets, customer conversations across different channels and missed follow-ups. What if everything worked together in one system?",
+      "Custom CRM development involves building customer relationship management software around your organisation's workflows, requirements and existing systems.",
+      "Unlike off-the-shelf platforms, a custom CRM gives businesses greater control over sales processes, customer information and integrations. For organisations considering CRM development in the UAE, this means software designed around how their teams actually work.",
+    ],
+    benefits: [],
+    howHelpsHeading: "How Custom CRM Development Helps Your Business",
+    howHelpsIntro:
+      "Our custom CRM development services help businesses connect customer information, sales activities and internal workflows.",
+    howHelps: [
+      {
+        title: "Centralise customer information",
+        body: "Manage contacts, interactions, account details and sales history in one accessible platform.",
+      },
+      {
+        title: "Improve sales efficiency",
+        body: "Track leads and opportunities while automating assignments, follow-ups and repetitive tasks to reduce manual work.",
+      },
+      {
+        title: "Connect your business systems",
+        body: "Integrate your CRM with ERP platforms, communication tools, websites and other business applications.",
+      },
+      {
+        title: "Support business growth",
+        body: "Build a flexible system that accommodates new processes, users and functionality as your organisation evolves.",
+      },
+    ],
+    processHeading: "Our Custom CRM Development Process",
+    processIntro:
+      "Our approach to CRM development in Dubai combines business analysis, product design and software engineering to create systems aligned with your sales operations.",
+    process: [
+      {
+        title: "Understand Your Business Requirements",
+        body: "We review your sales processes, customer journeys, existing tools and operational challenges to identify what your CRM needs to accomplish.",
+      },
+      {
+        title: "Plan the CRM Architecture and Workflows",
+        body: "We define system requirements, user roles, data structures, sales pipelines and integrations before establishing a clear development plan.",
+      },
+      {
+        title: "Design and Develop Your Custom CRM",
+        body: "We build the agreed CRM features, dashboards and workflows, focusing on usability, system performance and compatibility with your business processes.",
+      },
+      {
+        title: "Integrate and Test the System",
+        body: "We connect relevant business applications and test functionality, data accuracy, user permissions and exception handling against the agreed requirements.",
+      },
+      {
+        title: "Deploy and Support Adoption",
+        body: "We support deployment, user onboarding and system handover. Ongoing maintenance and enhancements can be arranged according to your business needs.",
+      },
+    ],
+    outcomesHeading: "Custom CRM Development Deliverables",
+    outcomesIntro:
+      "Depending on your organisation's requirements and agreed scope, deliverables may include:",
+    outcomes: [
+      "CRM requirements, architecture and database design.",
+      "Custom CRM interfaces and user dashboards.",
+      "Contact, customer and account management.",
+      "Lead capture, tracking and sales pipeline management.",
+      "Automated assignments, reminders and follow-up workflows.",
+      "Customer activity and communication history.",
+      "Role-based access and user permissions.",
+      "Sales reporting and performance dashboards.",
+      "API integrations and data migration from existing systems.",
+      "System testing, deployment, documentation and user onboarding.",
+    ],
+    whyUsHeading: "Why Choose Vedha for Custom CRM Development?",
+    whyUs: [
+      "Choosing a CRM development company in Dubai means finding a partner who understands your sales operations as well as the technology required to support them.",
+      "As a custom CRM development agency, Vedha combines software engineering, product design and business understanding to create systems around how your organisation works.",
+      "Rather than adapting your processes to fit predefined software limitations, we focus on developing a CRM that supports your teams, connects with existing tools and can evolve with your business.",
+    ],
+    faqHeading: "Frequently Asked Questions",
+    faqs: [
+      {
+        question:
+          "What is the difference between custom CRM development and CRM implementation?",
+        answer:
+          "Custom CRM development builds software around your requirements. CRM implementation typically involves configuring and deploying an existing platform such as Salesforce, HubSpot or Zoho.",
+      },
+      {
+        question:
+          "Do you provide CRM development services in Dubai and across the UAE?",
+        answer:
+          "Yes. Vedha provides CRM development services in Dubai and across the UAE, building systems tailored to your sales processes and operational requirements.",
+      },
+      {
+        question: "How do I choose a custom CRM development agency in Dubai?",
+        answer:
+          "Look for a partner that understands your workflows, integration needs and growth plans, with a clear development approach and suitable support options.",
+      },
+      {
+        question: "How much does custom CRM development cost?",
+        answer:
+          "Costs depend on required features, integrations and system complexity. We assess your requirements before recommending a development approach and providing an estimate.",
+      },
+      {
+        question:
+          "Can a custom CRM integrate with our existing business software?",
+        answer:
+          "Yes. Custom CRM systems can connect with ERP platforms, accounting software, websites, email, WhatsApp and other applications, subject to API availability and compatibility.",
+      },
+      {
+        question: "Can Vedha replace our existing CRM with a custom solution?",
+        answer:
+          "Yes. We can assess your existing CRM, plan its replacement and support data migration based on your current platform, data quality and requirements.",
+      },
+    ],
+    ctaTitle: "Build a CRM Around the Way Your Business Works",
+    ctaBody:
+      "Tell us about your existing systems, sales challenges and requirements. Our Dubai-based team will recommend a suitable development approach and next steps.",
+    ctaPrimaryLabel: "Discuss Your Custom CRM Development Needs",
+    ctaPrimaryHref: "/#book",
+    ctaSecondaryLabel: "Contact Vedha",
+    ctaSecondaryHref: "/contact/",
+    alternateNames: [
+      "Custom CRM",
+      "Bespoke CRM development",
+      "CRM software development",
+    ],
+    serviceType: "Custom CRM development",
+    relatedSlugs: [
+      "crm-consulting-and-strategy",
+      "crm-implementation",
+      "crm-migration",
+      "sales-pipeline-configuration",
+      "lead-capture-and-routing",
+      "sales-follow-up-automation",
+    ],
+    keywords: [
+      "custom crm development company uae",
+      "custom crm development in dubai",
+      "custom crm development company in uae",
+      "crm development in uae",
+      "custom crm development agency in dubai",
+      "crm development agency in dubai",
+      "crm development company in dubai",
+      "crm development in dubai",
+      "crm development services in dubai",
+      "custom crm development services",
+    ],
+  },
+  "manufacturing-erp": {
+    seoTitle: "Manufacturing ERP Services in Dubai & UAE | ERP Solutions by Vedha",
+    seoDescription:
+      "Looking for manufacturing ERP in Dubai? Explore Vedha's solutions for production planning, inventory, shop-floor operations, and system integration.",
+    h1: "Manufacturing ERP Solutions in Dubai and the UAE",
+    lede: "Connect production, inventory and business operations with manufacturing ERP in Dubai. Vedha helps manufacturers across the UAE select, implement and customise ERP systems that bring production planning, material management, shop-floor operations and financial reporting into one connected environment.",
+    summary:
+      "Practical ERP solutions designed around your manufacturing processes, operational requirements and business growth.",
+    whyHeading: "What Is Manufacturing ERP?",
+    whyImportant: [
+      "Production schedules change, materials run short and teams rely on separate spreadsheets to track orders. How do you keep manufacturing operations connected?",
+      "Manufacturing ERP is enterprise resource planning software that helps businesses manage production, materials, inventory, procurement and related financial processes within a centralised system.",
+      "For businesses exploring manufacturing ERP in the UAE, the right solution can improve operational visibility, reduce manual coordination and help teams make informed production decisions.",
+    ],
+    benefits: [],
+    howHelpsHeading: "How Manufacturing ERP Helps Your Business",
+    howHelpsIntro:
+      "Vedha helps manufacturers connect operational processes, improve information flow and manage production activities through ERP solutions tailored to their requirements.",
+    howHelps: [
+      {
+        title: "Improve production planning",
+        body: "Coordinate manufacturing schedules, work orders and resource requirements to support more reliable production workflows.",
+      },
+      {
+        title: "Manage materials and inventory",
+        body: "Track raw materials, bills of materials (BOMs), stock movements and consumption across manufacturing operations.",
+      },
+      {
+        title: "Connect departments and systems",
+        body: "Bring production, procurement, inventory and finance together to reduce disconnected records and repetitive data entry.",
+      },
+      {
+        title: "Strengthen operational visibility",
+        body: "Monitor production progress, material availability, costs and key performance indicators through connected reporting.",
+      },
+    ],
+    processHeading: "Our Manufacturing ERP Implementation Process",
+    processIntro:
+      "Our approach combines manufacturing ERP consulting, system configuration and integration to deliver solutions aligned with your existing operations.",
+    process: [
+      {
+        title: "Assess Manufacturing Requirements",
+        body: "We review your production processes, material flows, existing software and operational challenges to identify ERP requirements and implementation priorities.",
+      },
+      {
+        title: "Select and Plan the ERP Solution",
+        body: "We assess suitable ERP options, define required modules, map workflows and establish a phased implementation plan based on your business needs.",
+      },
+      {
+        title: "Configure and Customise ERP Modules",
+        body: "We configure production planning, inventory, procurement and related modules, developing custom workflows or extensions where standard functionality does not meet requirements.",
+      },
+      {
+        title: "Integrate and Validate Operations",
+        body: "We connect relevant business systems and validate data accuracy, production workflows, access permissions and reporting against agreed requirements.",
+      },
+      {
+        title: "Deploy and Support Adoption",
+        body: "We support data migration, user training, deployment and system handover. Ongoing maintenance and ERP optimisation can be arranged separately.",
+      },
+    ],
+    outcomesHeading: "Manufacturing ERP Features and Deliverables",
+    outcomesIntro:
+      "Depending on your manufacturing requirements and agreed scope, deliverables may include:",
+    outcomes: [
+      "ERP requirements assessment and implementation roadmap.",
+      "ERP platform selection, configuration and customisation.",
+      "Production planning and scheduling workflows.",
+      "Bill of materials (BOM) and work-order management.",
+      "Raw material, inventory and stock movement tracking.",
+      "Procurement and supplier management workflows.",
+      "Shop-floor activity and production status monitoring.",
+      "Integration with finance, inventory and existing business systems.",
+      "Manufacturing dashboards, costing and operational reporting.",
+      "Data migration, testing, user training and deployment support.",
+    ],
+    whyUsHeading: "Why Choose Vedha for Manufacturing ERP?",
+    whyUs: [
+      "Choosing a manufacturing ERP consultant means finding a partner who understands how production processes, business systems and operational requirements connect.",
+      "As a Dubai-based technology partner, Vedha combines ERP consulting, software development and systems integration to help manufacturers implement solutions suited to their operations.",
+      "We focus on practical workflows, appropriate customisation and connected systems rather than forcing your business to adapt to unnecessary software complexity. Our approach supports manufacturers from initial planning through implementation and ongoing improvement.",
+    ],
+    faqHeading: "Frequently Asked Questions",
+    faqs: [
+      {
+        question:
+          "Do you provide manufacturing ERP consulting in Dubai and across the UAE?",
+        answer:
+          "Yes. Vedha provides manufacturing ERP consulting for businesses in Dubai and across the UAE, covering requirements assessment, ERP selection, implementation planning and customisation.",
+      },
+      {
+        question: "What types of manufacturing businesses can use ERP software?",
+        answer:
+          "Manufacturing ERP can support discrete manufacturing, food production, bakeries and other production businesses. System features depend on the industry's processes and operational requirements.",
+      },
+      {
+        question:
+          "Can Vedha implement ERP for bakeries and food manufacturers in Dubai?",
+        answer:
+          "We can cater to bakery ERP requirements in Dubai, including ingredient inventory, recipes, production planning and batch tracking, before recommending a suitable solution.",
+      },
+      {
+        question:
+          "Can manufacturing ERP integrate with existing business systems?",
+        answer:
+          "Yes. As a manufacturing ERP integration partner in the UAE, Vedha can connect ERP platforms with compatible inventory, accounting, procurement and other operational systems.",
+      },
+      {
+        question:
+          "How do I choose a manufacturing ERP implementation partner in the UAE?",
+        answer:
+          "Look for a partner that understands your production workflows, existing systems and integration needs, with a clear approach to implementation, testing and user adoption.",
+      },
+      {
+        question: "How much does manufacturing ERP implementation cost?",
+        answer:
+          "Costs depend on the ERP platform, number of users, required modules, customisation and integrations. We assess your requirements before providing a project estimate.",
+      },
+    ],
+    ctaTitle: "Connect Your Manufacturing Operations with ERP",
+    ctaBody:
+      "Tell us about your manufacturing processes, current systems and operational challenges. Our Dubai-based team will recommend a suitable approach and next steps.",
+    ctaPrimaryLabel: "Discuss Your Manufacturing ERP Needs",
+    ctaPrimaryHref: "/#book",
+    ctaSecondaryLabel: "Contact Vedha",
+    ctaSecondaryHref: "/contact/",
+    alternateNames: [
+      "Manufacturing ERP software",
+      "Manufacturing ERP consulting",
+      "Discrete manufacturing ERP",
+    ],
+    serviceType: "Manufacturing ERP implementation and consulting",
+    relatedSlugs: [
+      "erp-consulting-and-strategy",
+      "erp-implementation",
+      "erp-customisation",
+      "erp-integration",
+      "erp-maintenance-and-optimisation",
+      "erp-user-training",
+    ],
+    keywords: [
+      "manufacturing erp dubai",
+      "manufacturing erp consultant",
+      "manufacturing erp uae",
+      "manufacturing erp software dubai",
+      "bakery erp dubai",
+      "manufacturing erp consultant uae",
+      "manufacturing erp integration partner uae",
+      "manufacturing erp implementation partner uae",
+      "discrete manufacturing erp dubai",
+      "manufacturing erp consulting",
+    ],
+  },
 };
