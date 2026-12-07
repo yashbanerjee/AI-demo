@@ -2916,6 +2916,146 @@ const customLandings: Record<string, Partial<ServiceLandingContent>> = {
       "Vedha",
     ],
   },
+  "website-redesign": {
+    seoTitle: "Website Redesign Services Dubai | Build with Vedha",
+    seoDescription:
+      "Looking for website redesign in Dubai? Improve your site's design, user experience and performance with Vedha. Explore our website redesign services.",
+    h1: "Website Redesign in Dubai and the UAE",
+    lede: "Modernise your digital presence with website redesign in Dubai. Vedha helps businesses across the UAE improve design, navigation and user experience while preserving valuable content and search visibility.",
+    summary:
+      "Thoughtful design, improved performance and a website built around your business goals.",
+    whyHeading: "What Is Website Redesign?",
+    whyImportant: [
+      "Your website may still work, but does it reflect your brand, make information easy to find and encourage visitors to take action?",
+      "Website redesign involves improving an existing website's appearance, structure, functionality and user experience to better serve its visitors and business objectives.",
+      "Whether your website feels outdated, performs poorly on mobile devices or struggles to generate enquiries, a redesign can address these issues while retaining valuable existing content and functionality.",
+    ],
+    benefits: [],
+    howHelpsHeading: "How Website Redesign Helps Your Business",
+    howHelpsIntro:
+      "Vedha's website redesign services in Dubai help businesses create more effective digital experiences that support their brand and commercial goals.",
+    howHelps: [
+      {
+        title: "Strengthen your brand presence",
+        body: "Refresh your website's visual identity with consistent design, clearer messaging and a professional appearance that builds credibility.",
+      },
+      {
+        title: "Improve user experience",
+        body: "Simplify navigation, improve mobile responsiveness and make it easier for visitors to find information and complete important actions.",
+      },
+      {
+        title: "Support better conversions",
+        body: "Create clearer page layouts, stronger calls to action and more intuitive journeys that encourage enquiries and customer engagement.",
+      },
+      {
+        title: "Improve website performance",
+        body: "Address usability, loading speed and structural issues while creating a more maintainable website that supports future updates.",
+      },
+    ],
+    processHeading: "Our Website Redesign Process",
+    processIntro:
+      "Our approach combines website design and development with an understanding of your existing site, business objectives and technical requirements.",
+    process: [
+      {
+        title: "Assess Your Existing Website",
+        body: "We evaluate your website's current performance and user experience to identify problems and establish redesign priorities.",
+      },
+      {
+        title: "Plan the Website Structure and Experience",
+        body: "We plan clearer navigation and user journeys while considering your existing content and preserving important SEO elements.",
+      },
+      {
+        title: "Redesign the Website Interface",
+        body: "We create responsive page designs that reflect your brand and make the website easier to navigate across devices.",
+      },
+      {
+        title: "Develop and Test the Website",
+        body: "We implement the approved designs and required functionality, then test the website to ensure it performs reliably across devices.",
+      },
+      {
+        title: "Launch and Support the Transition",
+        body: "We prepare your redesigned website for launch, check SEO settings and validate key functionality. Ongoing improvements can be scoped separately.",
+      },
+    ],
+    outcomesHeading: "Website Redesign Deliverables",
+    outcomesIntro:
+      "Depending on your website's requirements and agreed scope, deliverables may include:",
+    outcomes: [
+      "Existing website assessment and redesign requirements.",
+      "Website structure, navigation and user journey planning.",
+      "Redesigned website pages, responsive layouts and reusable components.",
+      "Refined content structure and page messaging.",
+      "CMS configuration and content management improvements.",
+      "Contact forms, calls to action and required integrations.",
+      "Website speed, responsiveness and functionality testing.",
+      "SEO preservation review, redirects and metadata migration where required.",
+      "Website deployment, documentation and handover support.",
+    ],
+    whyUsHeading: "Why Choose Vedha for Website Redesign?",
+    whyUs: [
+      "Choosing a website redesign agency means finding a partner who understands how design, technology and business objectives work together.",
+      "As a Dubai-based technology partner, Vedha combines web design in the UAE with development expertise to improve your website's appearance, usability and functionality. We consider your existing systems and long-term requirements to deliver a redesign that serves a clear business purpose.",
+    ],
+    faqHeading: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "How much does website redesign cost in Dubai?",
+        answer:
+          "For a mid-size organisation, website redesign in Dubai typically starts from around AED 5,000–6,000. Final costs depend on the scope, existing platform, design requirements and functionality.",
+      },
+      {
+        question: "What is the difference between website redesign and website rebuild?",
+        answer:
+          "A redesign improves your website's design, content, user experience and performance while retaining its core platform. A rebuild replaces the underlying technology or structure when existing systems limit functionality or growth.",
+      },
+      {
+        question: "Will redesigning my website affect its Google rankings?",
+        answer:
+          "A redesign can affect search visibility, especially when URLs, content or website structure change. We consider existing SEO elements and appropriate redirects during planning.",
+      },
+      {
+        question: "Can Vedha redesign my website without changing its platform?",
+        answer:
+          "Yes, where the existing platform supports the required improvements. We assess its limitations before recommending whether to retain, upgrade or replace it.",
+      },
+      {
+        question: "Do you provide website redesign services across the UAE?",
+        answer:
+          "Yes. Vedha provides web redesign in Dubai and supports businesses across the UAE, tailoring website improvements to their brand, users and business requirements.",
+      },
+      {
+        question: "Why choose Vedha instead of an individual website designer in Dubai?",
+        answer:
+          "Vedha brings together experienced specialists across design and development to handle larger, more complex website projects. Our combined expertise allows us to coordinate the work and deliver a complete redesign.",
+      },
+    ],
+    ctaTitle: "Give Your Website a Better Experience and Purpose",
+    ctaBody:
+      "Tell us about your existing website, challenges and goals. Our Dubai-based team will recommend a suitable redesign approach and next steps.",
+    ctaPrimaryLabel: "Discuss Your Website Redesign Needs",
+    ctaPrimaryHref: "/#book",
+    ctaSecondaryLabel: "Contact Vedha",
+    ctaSecondaryHref: "/contact/",
+    relatedSlugs: [
+      "website-migration",
+      "cms-implementation",
+      "website-performance-optimisation",
+      "technical-seo",
+      "website-maintenance",
+      "multilingual-websites",
+    ],
+    keywords: [
+      "website redesign dubai",
+      "website redesign services in dubai",
+      "website design and development",
+      "website redesign agency",
+      "website designer in dubai",
+      "web redesign in dubai",
+      "web design in uae",
+      "Website Design & Development",
+      "Vedha",
+    ],
+  },
   "cms-implementation": {
     seoTitle: "CMS Implementation in Dubai | CMS Development | Vedha",
     seoDescription:
@@ -3808,7 +3948,7 @@ const customLandings: Record<string, Partial<ServiceLandingContent>> = {
     seoDescription:
       "Looking for manufacturing ERP in Dubai? Explore Vedha's solutions for production planning, inventory, shop-floor operations, and system integration.",
     h1: "Manufacturing ERP Solutions in Dubai and the UAE",
-    lede: "Connect production, inventory and business operations with manufacturing ERP in Dubai. Vedha helps manufacturers across the UAE select, implement and customise ERP systems that bring production planning, material management, shop-floor operations and financial reporting into one connected environment.",
+    lede: "Connect production, inventory, and business operations with manufacturing ERP in Dubai. Vedha implements and customises ERP systems that streamline production planning, material management and financial reporting.",
     summary:
       "Practical ERP solutions designed around your manufacturing processes, operational requirements and business growth.",
     whyHeading: "What Is Manufacturing ERP?",

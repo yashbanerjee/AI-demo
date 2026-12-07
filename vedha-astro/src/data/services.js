@@ -787,7 +787,7 @@ const servicePillars = [
           {
             name: "Website redesign",
             description:
-              "Full redesign of an existing site to improve structure, design, and conversion performance.",
+              "Thoughtful design, improved performance and a website built around your business goals.",
           },
           {
             name: "Website migration",
