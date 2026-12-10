@@ -108,7 +108,13 @@ const schema = [
         <h2 id="why-heading">{landing.whyHeading ?? `Why ${service.name} is important`}</h2>
       </header>
       <div class="svc-leaf__prose">
-        {landing.whyImportant.map((p) => <p set:html={renderInline(p)} />)}
+        {landing.whyImportant.map((p) =>
+          p.trimStart().startsWith("<") ? (
+            <div class="svc-leaf__rich" set:html={p} />
+          ) : (
+            <p set:html={renderInline(p)} />
+          )
+        )}
       </div>
       {landing.benefits.length > 0 && (
         <ul class="svc-leaf__benefits">
@@ -393,6 +399,33 @@ const schema = [
   }
   .svc-leaf__prose :global(a:hover) {
     text-decoration-color: currentColor;
+  }
+  .svc-leaf__rich :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--text-md);
+    line-height: var(--leading-normal);
+  }
+  .svc-leaf__rich :global(th),
+  .svc-leaf__rich :global(td) {
+    border: 1px solid rgba(17, 17, 17, 0.12);
+    padding: 0.7rem 0.9rem;
+    text-align: left;
+    vertical-align: top;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+  .svc-leaf__rich :global(th) {
+    background: rgba(17, 17, 17, 0.04);
+    font-weight: var(--weight-semibold);
+    color: var(--ink);
+  }
+  .svc-leaf__rich :global(td) {
+    color: var(--ink-soft);
+  }
+  .svc-leaf__rich :global(em),
+  .svc-leaf__prose :global(em) {
+    font-style: italic;
   }
 
   .svc-leaf__benefits {

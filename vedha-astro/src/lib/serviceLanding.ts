@@ -3617,6 +3617,163 @@ const customLandings: Record<string, Partial<ServiceLandingContent>> = {
       "Vedha Tech",
     ],
   },
+  "ai-search-visibility-audits": {
+    seoTitle: "AI Search Visibility Dubai | Audit Your Brand with Vedha",
+    seoDescription:
+      "How visible is your brand in AI search? Explore Vedha's AI search visibility audits in Dubai and UAE to assess mentions, citations and competitor presence.",
+    h1: "AI Search Visibility Audits in Dubai and the UAE",
+    lede: "Understand how your brand appears in AI-generated answers with AI search visibility audits in Dubai. Vedha helps businesses across the UAE assess brand mentions, citations and competitor visibility to identify opportunities for improvement.",
+    summary:
+      "Clear visibility insights, practical recommendations and a roadmap to strengthen your presence in AI search.",
+    whyHeading: "What Is an AI Search Visibility Audit?",
+    whyImportant: [
+      "Your website may rank on Google, but does your business appear when customers ask ChatGPT, Gemini or Perplexity for recommendations?",
+      "An AI search visibility audit examines how AI-powered platforms mention, cite and describe your business when responding to relevant customer questions. It helps identify gaps in brand recognition and content relevance, showing where improvements may be needed.",
+      "For example, an audit may reveal the following:",
+      `<table>
+  <thead>
+    <tr><th>Audit Metric</th><th>Example Finding</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Brand mentions</td><td>Mentioned in 8 of 20 tested responses</td></tr>
+    <tr><td>Website citations</td><td>Website cited in 3 responses</td></tr>
+    <tr><td>Competitor visibility</td><td>Competitor mentioned in 14 responses</td></tr>
+    <tr><td>Brand accuracy</td><td>Outdated service information identified</td></tr>
+    <tr><td>Content opportunities</td><td>Missing answers to relevant customer questions</td></tr>
+  </tbody>
+</table>`,
+      "<p><em>Note: Illustrative example only. AI-generated responses can vary between tests.</em></p>",
+      "Learn more in our [AI Visibility Audit guide for UAE businesses](/blog/ai-visibility-audit-uae/).",
+    ],
+    benefits: [],
+    howHelpsHeading: "How AI Search Visibility Audits Help Your Business",
+    howHelpsIntro:
+      "Vedha's AI visibility services in the UAE help businesses understand their presence across AI-generated answers and identify opportunities for improvement.",
+    howHelps: [
+      {
+        title: "Understand your AI search presence",
+        body: "Identify when your brand appears in relevant AI-generated answers and whether your website is cited as a source.",
+      },
+      {
+        title: "Identify competitor visibility gaps",
+        body: "Compare your brand's presence with competitors to understand where they receive greater exposure.",
+      },
+      {
+        title: "Improve brand accuracy",
+        body: "Assess how AI platforms describe your business and identify outdated or inconsistent information.",
+      },
+      {
+        title: "Prioritise visibility improvements",
+        body: "Identify content and technical opportunities that may improve how AI systems discover and interpret your business.",
+      },
+    ],
+    processHeading: "Our AI Search Visibility Audit Process",
+    processIntro:
+      "Our approach combines AI search analysis, technical SEO and content evaluation to identify visibility gaps and recommend practical improvements.",
+    process: [
+      {
+        title: "Understand Your Business and Search Audience",
+        body: "We review your services and target audience to identify relevant questions customers may ask AI platforms when looking for businesses like yours.",
+      },
+      {
+        title: "Assess AI Search Visibility",
+        body: "We test relevant prompts across selected AI platforms to examine brand mentions, website citations and how your business is represented.",
+      },
+      {
+        title: "Analyse Competitor Visibility",
+        body: "We compare your brand's presence with relevant competitors to identify gaps in recommendations and understand which sources AI platforms reference.",
+      },
+      {
+        title: "Review Content and Technical Readiness",
+        body: "We assess website content and technical accessibility to identify issues that may affect how AI search systems discover or interpret your information.",
+      },
+      {
+        title: "Deliver Findings and Recommendations",
+        body: "We provide an audit report with key findings and prioritised recommendations. Implementation and ongoing monitoring can be scoped separately.",
+      },
+    ],
+    outcomesHeading: "AI Search Visibility Audit Deliverables",
+    outcomesIntro:
+      "Depending on your website's requirements and agreed scope, deliverables may include:",
+    outcomes: [
+      "Audit scope and relevant AI search prompt mapping.",
+      "Brand mention frequency and website citation analysis.",
+      "Competitor visibility benchmarking.",
+      "Brand accuracy and entity consistency assessment.",
+      "Website content and AI-readability review.",
+      "Technical accessibility and structured data assessment.",
+      "Consolidated audit report with prioritised recommendations and an implementation roadmap.",
+    ],
+    whyUsHeading: "Why Choose Vedha for AI Search Visibility Audits?",
+    whyUs: [
+      "Choosing an AI visibility agency in Dubai means finding a partner who understands how search technology, website content and business positioning work together.",
+      "As a Dubai-based technology partner, Vedha combines technical SEO expertise with an understanding of AI search systems. We focus on actionable findings rather than visibility scores alone, helping businesses understand what needs improvement and how to approach it.",
+    ],
+    faqHeading: "Frequently Asked Questions",
+    faqs: [
+      {
+        question:
+          "What is the difference between AI search visibility and traditional SEO?",
+        answer:
+          "Traditional SEO focuses on search engine rankings and organic traffic. AI visibility examines how brands appear in AI-generated answers, including mentions, citations and recommendations.",
+      },
+      {
+        question: "What are the best AI visibility tools for businesses in Dubai?",
+        answer:
+          "The best AI visibility tool depends on your monitoring needs and target platforms. We evaluate suitable tools alongside structured prompt testing to assess relevant brand visibility.",
+      },
+      {
+        question:
+          "Which marketing agencies in Dubai track AI search visibility for clients?",
+        answer:
+          "Agencies like Vedha offer AI search visibility audits to assess brand mentions, website citations and competitor visibility, along with ongoing monitoring to track changes over time.",
+      },
+      {
+        question:
+          "Can an AI visibility consultant in Dubai help improve our presence?",
+        answer:
+          "Yes, an AI visibility consultant can identify content gaps and technical improvements that support discoverability, although AI-generated mentions and recommendations cannot be guaranteed.",
+      },
+      {
+        question: "Which AI search platforms can be included in an audit?",
+        answer:
+          "Depending on scope, we can assess ChatGPT, Gemini, Perplexity and Google AI search experiences using relevant prompts to examine how your business appears.",
+      },
+      {
+        question: "Can Vedha monitor AI visibility after the initial audit?",
+        answer:
+          "Yes. Our [AI Brand-Mention Monitoring](/services/search-ai-visibility/ai-brand-mention-monitoring/) service can track visibility across agreed platforms and prompts, helping businesses evaluate changes following content or technical improvements.",
+      },
+    ],
+    ctaTitle: "Understand How AI Search Sees Your Business",
+    ctaBody:
+      "Tell us about your website and visibility goals. Our Dubai-based team will recommend a suitable audit scope and next steps.",
+    ctaPrimaryLabel: "Discuss Your AI Search Visibility Needs",
+    ctaPrimaryHref: "/#book",
+    ctaSecondaryLabel: "Contact Vedha",
+    ctaSecondaryHref: "/contact/",
+    relatedSlugs: [
+      "answer-engine-optimisation",
+      "ai-brand-mention-monitoring",
+      "entity-and-knowledge-optimisation",
+      "ai-readable-content-structuring",
+      "structured-data",
+      "search-and-ai-visibility-reporting",
+    ],
+    keywords: [
+      "ai search visibility dubai",
+      "ai visibility services uae",
+      "ai visibility dubai",
+      "ai visibility agency dubai",
+      "ai visibility uae",
+      "ai visibility consultant dubai",
+      "ai visibility tools dubai",
+      "ai search visibility tracking",
+      "ai brand mention monitoring",
+      "Search & AI Visibility",
+      "Vedha",
+    ],
+  },
   "answer-engine-optimisation": {
     seoTitle: "Answer Engine Optimisation (AEO) Services in Dubai | Vedha",
     seoDescription:

@@ -1557,7 +1557,7 @@ const servicePillars = [
           {
             name: "AI-search visibility audits",
             description:
-              "Reviews of how the brand appears in AI answers and generative search experiences.",
+              "Clear visibility insights, practical recommendations and a roadmap to strengthen your presence in AI search.",
           },
           {
             name: "AI brand-mention monitoring",
