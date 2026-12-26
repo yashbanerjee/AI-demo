@@ -429,7 +429,7 @@ const servicePillars = [
           {
             name: "Property-management ERP",
             description:
-              "ERP setups for property portfolios, leasing, facilities, and tenant billing.",
+              "Better portfolio visibility, connected teams and fewer manual processes.",
           },
           {
             name: "Logistics ERP",

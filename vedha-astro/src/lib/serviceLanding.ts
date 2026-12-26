@@ -4253,4 +4253,157 @@ const customLandings: Record<string, Partial<ServiceLandingContent>> = {
       "manufacturing erp consulting",
     ],
   },
+  "property-management-erp": {
+    seoTitle: "Property Management ERP in Dubai & UAE | Build with Vedha",
+    seoDescription:
+      "Looking for property management ERP in Dubai? Connect leasing, tenant management, rent collections and financial reporting. Explore Vedha's ERP solutions.",
+    h1: "Property Management ERP in Dubai and the UAE",
+    lede: "Streamline real estate operations with ERP solutions built for property management companies. Vedha helps businesses implement and customise property management ERP in Dubai and across the UAE, connecting leasing, tenant management, maintenance and financial operations in one system.",
+    summary:
+      "Better portfolio visibility, connected teams and fewer manual processes.",
+    whyHeading: "What Is Property Management ERP?",
+    whyImportant: [
+      "Managing multiple buildings and tenants becomes complicated when leasing teams, maintenance departments and finance teams work with disconnected information.",
+      "Property management ERP is enterprise resource planning software that connects property operations with wider business functions. It enables management companies to coordinate leasing, rent collections, maintenance and financial reporting through a centralised system.",
+      "For companies exploring enterprise resource planning for real estate in Dubai, a connected system provides greater control over portfolios, more consistent workflows and better visibility across operations.",
+    ],
+    benefits: [],
+    howHelpsHeading: "How Property Management ERP Helps Your Business",
+    howHelpsIntro:
+      "Vedha helps property management companies streamline their operations through ERP solutions tailored to their portfolio structure and business requirements.",
+    howHelps: [
+      {
+        title: "Centralise portfolio management",
+        body: "Manage multiple properties, unit availability, occupancy and tenant information within one connected platform.",
+      },
+      {
+        title: "Streamline leasing and collections",
+        body: "Track agreements, renewals and rental payments while reducing manual coordination between leasing and finance teams.",
+      },
+      {
+        title: "Coordinate maintenance operations",
+        body: "Organise service requests and work orders, with clearer visibility into maintenance progress and associated costs.",
+      },
+      {
+        title: "Strengthen financial oversight",
+        body: "Connect operational records with accounting systems to monitor collections, expenses and performance across managed properties.",
+      },
+    ],
+    processHeading: "Our Property Management ERP Implementation Process",
+    processIntro:
+      "Our approach combines ERP consulting, system configuration and integration to develop solutions around your company's operating model.",
+    process: [
+      {
+        title: "Assess Your Property Management Operations",
+        body: "We review your portfolio structure and existing workflows to identify operational challenges, system requirements and implementation priorities.",
+      },
+      {
+        title: "Plan the ERP Solution",
+        body: "We assess suitable real estate ERP software in Dubai and define the modules required to support your leasing, management and financial processes.",
+      },
+      {
+        title: "Configure and Customise Modules",
+        body: "We configure the system around your property management workflows, developing custom functionality where standard ERP modules do not meet your requirements.",
+      },
+      {
+        title: "Integrate and Test the System",
+        body: "We connect relevant business applications and test operational workflows to ensure accurate information flows between property management and finance teams.",
+      },
+      {
+        title: "Deploy and Support Adoption",
+        body: "We support data migration, deployment and employee training to help your teams transition to the new system. Ongoing improvements can be scoped separately.",
+      },
+    ],
+    outcomesHeading: "Property Management ERP Features and Deliverables",
+    outcomesIntro:
+      "Depending on your organisation's requirements and agreed scope, deliverables may include:",
+    outcomes: [
+      "Property management requirements and implementation roadmap.",
+      "ERP platform selection, configuration and customisation.",
+      "Multi-property, building and unit management.",
+      "Tenant records and lease agreement management.",
+      "Rental invoicing, payment schedules and collection tracking.",
+      "Lease renewal, expiry and occupancy monitoring.",
+      "Maintenance requests and work-order management.",
+      "Accounting integration and financial workflows.",
+      "Portfolio dashboards, owner reporting and performance analysis.",
+      "Data migration, system testing, deployment and employee training.",
+    ],
+    whyUsHeading: "Why Choose Vedha for Property Management ERP?",
+    whyUs: [
+      "Choosing a property management ERP consultant means finding a partner who understands how leasing operations, portfolio management and financial processes need to work together.",
+      "As a Dubai-based technology partner, Vedha combines ERP consulting, software development and systems integration to support complex business requirements. We help property management companies connect their departments, customise operational workflows and build systems that can accommodate growing portfolios.",
+    ],
+    faqHeading: "Frequently Asked Questions",
+    faqs: [
+      {
+        question: "Who should use property management ERP software?",
+        answer:
+          "Property management ERP is suited to management companies and real estate groups overseeing multiple properties, particularly those requiring connected leasing, maintenance and financial operations.",
+      },
+      {
+        question: "What property management ERP modules are typically included?",
+        answer:
+          "Common property management ERP modules cover property portfolios, tenant management, leasing, rental billing, maintenance and financial reporting. The final configuration depends on your requirements.",
+      },
+      {
+        question: "What is the difference between property management software and ERP?",
+        answer:
+          "Property management software focuses on day-to-day property operations. ERP connects these activities with wider business functions, including accounting, procurement and consolidated reporting.",
+      },
+      {
+        question:
+          "Can Vedha help businesses implement ERP platforms such as Kemtova ERP?",
+        answer:
+          "Vedha can help assess third-party ERP platforms such as Kemtova ERP against your operational requirements. Implementation or integration support depends on technical compatibility and vendor permissions.",
+      },
+      {
+        question:
+          "Can property management ERP support multiple properties and management portfolios?",
+        answer:
+          "Yes. ERP systems can manage multiple buildings, portfolios and business entities, with appropriate reporting structures and user permissions configured according to organisational requirements.",
+      },
+      {
+        question:
+          "Can Vedha integrate property management ERP with accounting software?",
+        answer:
+          "Yes. We can connect compatible accounting platforms and existing business applications, subject to available APIs and integration requirements.",
+      },
+      {
+        question:
+          "How much does property management ERP implementation cost in Dubai?",
+        answer:
+          "Costs depend on the selected platform, portfolio complexity, required modules and integrations. We assess your requirements before providing a project estimate.",
+      },
+    ],
+    ctaTitle: "Connect Your Property Management Operations with ERP",
+    ctaBody:
+      "Tell us about your managed portfolios, existing systems and operational challenges. Our Dubai-based team will recommend a suitable ERP implementation approach and next steps. Whether you're implementing a new property management ERP in Dubai or improving an existing system, Vedha can help you plan the next steps.",
+    ctaPrimaryLabel: "Discuss Your Property Management ERP Needs",
+    ctaPrimaryHref: "/#book",
+    ctaSecondaryLabel: "Contact Vedha",
+    ctaSecondaryHref: "/contact/",
+    relatedSlugs: [
+      "erp-consulting",
+      "erp-implementation",
+      "erp-customisation",
+      "erp-integrations",
+      "construction-erp",
+      "manufacturing-erp",
+    ],
+    keywords: [
+      "property management erp in dubai",
+      "property management erp",
+      "property management erp in uae",
+      "enterprise resource planning for real estate in dubai",
+      "real estate erp in dubai",
+      "real estate erp software in dubai",
+      "property management erp modules",
+      "tenant management",
+      "property management erp consultant",
+      "kemtova erp",
+      "ERP Solutions",
+      "Vedha",
+    ],
+  },
 };
