@@ -1,5 +1,6 @@
 ---
 import PhoneField from "./PhoneField.astro";
+import FormGuard from "./FormGuard.astro";
 ---
 
 <!-- Contextual enquiry popup — opened from a service list item -->
@@ -57,6 +58,7 @@ import PhoneField from "./PhoneField.astro";
       </div>
 
       <div class="enquiry-modal__actions">
+        <FormGuard />
         <button class="btn btn--dark btn--wide" type="submit"><span>Send enquiry</span></button>
         <p class="form-note" data-form-note hidden role="status" aria-live="polite"></p>
         <p class="enquiry-modal__terms">By contacting us, you accept our <a href="/privacy-policy/">Privacy Policy</a>.</p>

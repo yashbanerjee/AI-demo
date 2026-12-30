@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { breadcrumbSchema } from "../../lib/schema";
+import { addressLines, company } from "../../lib/company";
 
 const pagePath = "/privacy-policy/";
 const schema = breadcrumbSchema([
@@ -20,13 +21,13 @@ const schema = breadcrumbSchema([
         This policy explains how Vedha Technologies LLC-FZ (“Vedha”, “we”, “us”) handles personal information
         when you visit vedha.ae, send an enquiry, or engage us for software, design, or related services.
       </p>
-      <p class="legal__meta">Last updated: 17 October 2026</p>
+      <p class="legal__meta">Last updated: 30 December 2026</p>
     </header>
 
     <section>
       <h2>Who we are</h2>
       <p>
-        Vedha Technologies LLC-FZ is a software development company based in Dubai, United Arab Emirates.
+        {company.legalName} is a software development company based at {company.address.street}, {company.address.area}, {company.address.city}, {company.address.country}.
         We design and build websites, applications, and related digital systems for businesses.
       </p>
       <p>
@@ -51,7 +52,8 @@ const schema = breadcrumbSchema([
         <li>
           <strong>Website use.</strong> Standard technical data such as browser type, device, pages viewed,
           and approximate location derived from an IP address. If analytics is enabled, Google Analytics may
-          set cookies to understand how the site is used.
+          set cookies to understand how the site is used. When you submit a form, Cloudflare Turnstile may
+          process technical signals to tell people from automated spam.
         </li>
         <li>
           <strong>Bookings.</strong> Consultation bookings open a Google Calendar scheduling page. Google
@@ -82,6 +84,7 @@ const schema = breadcrumbSchema([
       <p>We share information only when it is needed to run the business or when the law requires it.</p>
       <ul>
         <li>Email and hosting providers that send messages and store form submissions.</li>
+        <li>Cloudflare, to check that form submissions come from a person rather than a bot.</li>
         <li>Analytics providers, when measurement is turned on for the website.</li>
         <li>Google, when you book a consultation through the calendar widget.</li>
         <li>Professional advisers such as accountants or lawyers, where a matter requires it.</li>
@@ -163,10 +166,10 @@ const schema = breadcrumbSchema([
     <section>
       <h2>Contact</h2>
       <p>
-        Vedha Technologies LLC-FZ<br />
-        Dubai, United Arab Emirates<br />
-        <a href="mailto:info@vedha.ae">info@vedha.ae</a><br />
-        <a href="tel:+971506583342">(+971) 50 658 3342</a>
+        {company.legalName}<br />
+        {addressLines.map((line) => <>{line}<br /></>)}
+        <a href={`mailto:${company.email}`}>{company.email}</a><br />
+        <a href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
       </p>
     </section>
   </article>

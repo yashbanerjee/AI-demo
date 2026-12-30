@@ -1,5 +1,6 @@
 ---
 import PhoneField from "../PhoneField.astro";
+import FormGuard from "../FormGuard.astro";
 
 const whatsappHref =
   "https://wa.me/971506583342?text=" +
@@ -102,6 +103,7 @@ const whatsappHref =
       </select>
     </label>
     <input type="hidden" name="service" value="web-development" />
+    <FormGuard />
     <button class="btn btn--dark btn--wide" type="submit">
       <span>Send message</span>
     </button>
