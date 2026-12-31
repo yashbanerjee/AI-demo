@@ -1,6 +1,7 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { getAllCategories, getAllServices, pillars } from "../data/services.js";
+import { company, postalAddressSchema } from "../lib/company";
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.origin ?? "https://vedha.ae";
@@ -37,15 +38,12 @@ export const GET: APIRoute = async ({ site }) => {
     numberOfItems: services.length,
     provider: {
       "@type": "Organization",
-      name: "Vedha Technologies",
+      name: company.name,
+      legalName: company.legalName,
       url: origin,
-      email: "info@vedha.ae",
-      telephone: "+971506583342",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Dubai",
-        addressCountry: "AE",
-      },
+      email: company.email,
+      telephone: company.phone,
+      address: postalAddressSchema,
     },
     pages: {
       home: `${origin}/`,

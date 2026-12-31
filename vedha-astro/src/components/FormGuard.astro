@@ -1,0 +1,13 @@
+---
+import { turnstileSiteKey } from "../lib/turnstile";
+
+const siteKey = turnstileSiteKey();
+---
+{/* Hidden from people; bots often fill every field. */}
+<div class="hp" aria-hidden="true" inert>
+  <label>
+    Company website
+    <input type="text" name="website" tabindex="-1" autocomplete="off" />
+  </label>
+</div>
+{siteKey && <div class="turnstile" data-turnstile data-sitekey={siteKey}></div>}

@@ -1,17 +1,31 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PhoneField from "../../components/PhoneField.astro";
+import FormGuard from "../../components/FormGuard.astro";
 import { breadcrumbSchema } from "../../lib/schema";
+import { addressLines, addressInline, company, mapsUrl } from "../../lib/company";
 
 const pagePath = "/contact/";
-const schema = breadcrumbSchema([
-  { name: "Home", path: "/" },
-  { name: "Contact", path: pagePath },
-]);
+const pageUrl = new URL(pagePath, Astro.site).toString();
+const schema = [
+  breadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "Contact", path: pagePath },
+  ]),
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${pageUrl}#contactpage`,
+    url: pageUrl,
+    name: `Contact ${company.name}`,
+    description: `Visit or contact ${company.name} at ${addressInline}.`,
+    mainEntity: { "@id": new URL("/#organization", Astro.site).toString() },
+  },
+];
 ---
 <BaseLayout
-  title="Contact — VEDHA"
-  description="Contact Vedha Technologies in Dubai — send an enquiry or book a free consultation."
+  title={`Contact Vedha Technologies | ${company.address.area}, ${company.address.city}`}
+  description={`Contact Vedha Technologies at ${addressInline}. Send an enquiry, call ${company.phoneDisplay}, or book a free consultation.`}
   ogImage="/images/photo-lake-jetty.jpg"
   preloadHeroImage="/images/photo-lake-jetty.jpg"
 >
@@ -28,7 +42,7 @@ const schema = breadcrumbSchema([
       />
       <h1 class="scene-banner__title">Contact</h1>
       <figcaption class="scene-banner__meta">
-        <span>Dubai</span>
+        <span>{company.address.area}, {company.address.city}</span>
         <span>Let’s talk</span>
       </figcaption>
     </figure>
@@ -73,6 +87,7 @@ const schema = breadcrumbSchema([
           <label>Description
             <textarea name="description" rows="5" placeholder="Tell us about your project" required></textarea>
           </label>
+          <FormGuard />
           <button class="btn btn--dark btn--wide" type="submit"><span>Send enquiry</span></button>
           <p class="form-note" data-form-note hidden role="status" aria-live="polite"></p>
           <p class="contact__terms">
@@ -84,18 +99,22 @@ const schema = breadcrumbSchema([
       <aside class="contact-page__aside" aria-label="Contact details">
         <section class="contact-page__panel">
           <p class="kicker">(New Projects / Business)</p>
-          <a href="mailto:info@vedha.ae">info@vedha.ae</a>
-          <a href="tel:+971506583342">(+971) 50 658 3342</a>
+          <a href={`mailto:${company.email}`}>{company.email}</a>
+          <a href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
         </section>
 
         <section class="contact-page__panel">
           <p class="kicker">(General Inquiries)</p>
-          <a href="mailto:info@vedha.ae">info@vedha.ae</a>
+          <a href={`mailto:${company.email}`}>{company.email}</a>
         </section>
 
         <section class="contact-page__panel">
-          <p class="kicker">(Location)</p>
-          <p>Dubai,<br />United Arab Emirates</p>
+          <p class="kicker">(Office)</p>
+          <address class="contact-page__address">
+            <strong>{company.name}</strong>
+            {addressLines.map((line) => <span>{line}</span>)}
+          </address>
+          <a href={mapsUrl} target="_blank" rel="noopener">Get directions</a>
         </section>
 
         <nav class="contact-page__panel" aria-label="Pages">
@@ -185,6 +204,20 @@ const schema = breadcrumbSchema([
     color: var(--ink-soft);
     font-size: var(--text-sm);
     line-height: var(--leading-normal);
+  }
+  .contact-page__address {
+    display: grid;
+    gap: 0.1rem;
+    font-style: normal;
+    color: var(--ink-soft);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+  }
+  .contact-page__address strong {
+    color: var(--ink);
+    font-weight: var(--weight-medium);
+    font-size: var(--text-md);
+    margin-bottom: 0.15rem;
   }
 
   @media (min-width: 64rem) {

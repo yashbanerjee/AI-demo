@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import { pillars, slugOf, getAllServices } from "../data/services.js";
 import { listPosts } from "../lib/db";
 import { textHeaders } from "../lib/sitemaps";
+import { addressInline, company } from "../lib/company";
 
 export const GET: APIRoute = async ({ site }) => {
   const origin = site?.origin ?? "https://vedha.ae";
@@ -31,7 +32,7 @@ export const GET: APIRoute = async ({ site }) => {
   const body = `# VEDHA
 > Dubai-based technology agency for strategy, product design, software engineering, automation, AI, integrations, cloud, and managed technology services.
 
-Vedha Technologies helps organisations across the UAE clarify technology choices and deliver production systems. Primary contact: info@vedha.ae. Phone: (+971) 50 658 3342. Location: Dubai, United Arab Emirates.
+${company.name} (${company.legalName}) helps organisations across the UAE clarify technology choices and deliver production systems. Primary contact: ${company.email}. Phone: ${company.phoneDisplay}. Office: ${addressInline}.
 
 ## Core pages
 - [Home](${origin}/): Company overview, studio, work, services, and contact

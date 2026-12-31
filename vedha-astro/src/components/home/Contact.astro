@@ -1,5 +1,6 @@
 ---
 import PhoneField from "../PhoneField.astro";
+import FormGuard from "../FormGuard.astro";
 ---
 
 <!-- ===== Contact / Enquiry ===== -->
@@ -51,6 +52,7 @@ import PhoneField from "../PhoneField.astro";
     <label>Description
       <textarea name="description" rows="5" placeholder="Tell us about your project" required></textarea>
     </label>
+    <FormGuard />
     <button class="btn btn--dark btn--wide" type="submit"><span>Send enquiry</span></button>
     <p class="form-note" data-form-note hidden role="status" aria-live="polite"></p>
     <p class="contact__terms">By contacting us, you accept our <a href="/privacy-policy/">Privacy Policy</a>.</p>

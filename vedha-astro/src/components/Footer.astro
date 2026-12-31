@@ -1,3 +1,6 @@
+---
+import { addressLines, company, mapsUrl } from "../lib/company";
+---
 <footer class="site-footer">
   <a class="footer-marquee" href="/contact/" aria-label="Build the next chapter of your business on technology made for it — contact us">
     <div class="footer-marquee__track" aria-hidden="true">
@@ -22,15 +25,18 @@
     </nav>
     <div class="site-footer__col">
       <p class="kicker kicker--light">(New Projects / Business)</p>
-      <a href="mailto:info@vedha.ae">info@vedha.ae</a>
-      <a href="tel:+971506583342">(+971) 50 658 3342</a>
+      <a href={`mailto:${company.email}`}>{company.email}</a>
+      <a href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
       <p class="kicker kicker--light">(General Inquiries)</p>
-      <a href="mailto:info@vedha.ae">info@vedha.ae</a>
+      <a href={`mailto:${company.email}`}>{company.email}</a>
     </div>
     <div class="site-footer__col">
       <p class="kicker kicker--light">(Location)</p>
-      <p>Dubai,<br />United Arab Emirates</p>
+      <address class="site-footer__address">
+        {addressLines.map((line) => <span>{line}</span>)}
+      </address>
+      <a href={mapsUrl} target="_blank" rel="noopener">Get directions</a>
     </div>
   </div>
-  <p class="site-footer__copyright">© 2026 Vedha Technologies LLC-FZ, Dubai — All rights reserved.</p>
+  <p class="site-footer__copyright">© 2026 {company.legalName}, {company.address.area}, {company.address.city} — All rights reserved.</p>
 </footer>

@@ -7,6 +7,12 @@ import {
   probeSmtpPort,
   sendContactMail,
 } from "../../lib/mail";
+import {
+  clientIp,
+  rateLimitForm,
+  turnstileEnabled,
+  verifyTurnstileToken,
+} from "../../lib/turnstile";
 
 export const prerender = false;
 
@@ -27,6 +33,8 @@ type Body = {
   notes?: string;
   deliveryEstimate?: string;
   deliveryPreference?: string;
+  turnstileToken?: string;
+  website?: string;
 };
 
 const json = (data: unknown, status = 200) =>
@@ -51,6 +59,13 @@ export const GET: APIRoute = async () => {
   return json({ ok: true, ...diagnostics, smtpProbe: probe });
 };
 
+const fakeSuccess = () =>
+  json({
+    ok: true,
+    message: "Thank you. We have received your request and will contact you within 48 hours to discuss solutions.",
+    saved: true,
+  });
+
 export const POST: APIRoute = async ({ request }) => {
   try {
     let body: Body;
@@ -58,6 +73,25 @@ export const POST: APIRoute = async ({ request }) => {
       body = (await request.json()) as Body;
     } catch {
       return json({ error: "Invalid request body." }, 400);
+    }
+
+    const ip = clientIp(request);
+    if (!rateLimitForm(ip)) {
+      return json({ error: "Too many submissions. Please wait a few minutes and try again." }, 429);
+    }
+
+    // Bots often fill every field, including this hidden one. Pretend it worked.
+    if (String(body.website || "").trim()) {
+      return fakeSuccess();
+    }
+
+    if (turnstileEnabled()) {
+      const check = await verifyTurnstileToken(String(body.turnstileToken || ""), ip);
+      if (!check.ok) {
+        return json({ error: check.error }, 400);
+      }
+    } else if (import.meta.env.PROD) {
+      console.warn("TURNSTILE_SECRET_KEY is not set — form posts are not captcha-checked.");
     }
 
     const type = String(body.type || "").trim();

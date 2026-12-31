@@ -1577,6 +1577,110 @@
 
   initPhoneFields();
 
+  // === Cloudflare Turnstile (spam check before /api/contact) ===
+  const turnstileSiteKey =
+    document.querySelector('meta[name="turnstile-site-key"]')?.getAttribute("content")?.trim() || "";
+  const turnstileWidgets = new WeakMap();
+
+  function loadTurnstile() {
+    if (!turnstileSiteKey) return Promise.resolve(null);
+    if (window.turnstile) return Promise.resolve(window.turnstile);
+    return new Promise((resolve, reject) => {
+      const started = Date.now();
+      const tick = () => {
+        if (window.turnstile) {
+          resolve(window.turnstile);
+          return;
+        }
+        if (Date.now() - started > 12000) {
+          reject(new Error("Security check failed to load. Please refresh and try again."));
+          return;
+        }
+        window.setTimeout(tick, 50);
+      };
+      tick();
+    });
+  }
+
+  async function renderTurnstile(el) {
+    if (!el || el.dataset.widgetId) return turnstileWidgets.get(el);
+    const api = await loadTurnstile();
+    if (!api) return null;
+    const state = { id: "", resolve: null, reject: null };
+    state.id = String(
+      api.render(el, {
+        sitekey: el.getAttribute("data-sitekey") || turnstileSiteKey,
+        appearance: "interaction-only",
+        theme: "auto",
+        callback: (token) => {
+          state.resolve?.(token);
+          state.resolve = null;
+          state.reject = null;
+        },
+        "error-callback": () => {
+          state.reject?.(new Error("Please complete the security check and try again."));
+          state.resolve = null;
+          state.reject = null;
+        },
+        "expired-callback": () => {
+          api.reset(state.id);
+        },
+      })
+    );
+    el.dataset.widgetId = state.id;
+    turnstileWidgets.set(el, state);
+    return state;
+  }
+
+  async function ensureTurnstileWidgets() {
+    if (!turnstileSiteKey) return;
+    await loadTurnstile();
+    for (const el of document.querySelectorAll("[data-turnstile]")) {
+      await renderTurnstile(el);
+    }
+  }
+
+  async function getTurnstileToken(form) {
+    if (!turnstileSiteKey) return "";
+    const el = form.querySelector("[data-turnstile]");
+    if (!el) return "";
+    const api = await loadTurnstile();
+    const state = (await renderTurnstile(el)) || turnstileWidgets.get(el);
+    if (!api || !state) {
+      throw new Error("Security check is still loading. Please try again.");
+    }
+    const existing = api.getResponse(state.id);
+    if (existing) return existing;
+    return new Promise((resolve, reject) => {
+      const timer = window.setTimeout(() => {
+        state.resolve = null;
+        state.reject = null;
+        reject(new Error("Please complete the security check and try again."));
+      }, 30000);
+      state.resolve = (token) => {
+        window.clearTimeout(timer);
+        resolve(token);
+      };
+      state.reject = (err) => {
+        window.clearTimeout(timer);
+        reject(err);
+      };
+      try {
+        api.execute(state.id);
+      } catch {
+        // Widget may already be running; wait for the callback.
+      }
+    });
+  }
+
+  function resetTurnstile(form) {
+    const el = form.querySelector("[data-turnstile]");
+    const state = el && turnstileWidgets.get(el);
+    if (state && window.turnstile) window.turnstile.reset(state.id);
+  }
+
+  ensureTurnstileWidgets().catch(() => {});
+
   document.querySelectorAll("form").forEach((form) => {
     form.addEventListener("submit", async (e) => {
       const type = resolveMailType(form);
@@ -1595,6 +1699,8 @@
 
       try {
         const payload = formPayload(form, type);
+        payload.website = String(new FormData(form).get("website") || "").trim();
+        payload.turnstileToken = await getTurnstileToken(form);
 
         if (type === "enquiry" || type === "service-enquiry") {
           if (!String(payload.phone || "").trim()) {
@@ -1697,6 +1803,7 @@
         } else {
           form.reset();
         }
+        resetTurnstile(form);
 
         setTimeout(() => {
           if (label) label.btn.textContent = label.original;
@@ -1708,6 +1815,7 @@
         if (label) label.btn.textContent = label.original;
         const message = err?.message || "Unable to send right now. Please try again.";
         showFormNote(form, message, true);
+        resetTurnstile(form);
       } finally {
         form.dataset.submitting = "0";
         if (submitBtn) submitBtn.disabled = false;

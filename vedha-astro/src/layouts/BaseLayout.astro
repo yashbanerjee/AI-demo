@@ -7,6 +7,8 @@ import BookingModal from "../components/BookingModal.astro";
 import ServiceEnquiryModal from "../components/ServiceEnquiryModal.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getSeoForPath } from "../lib/db";
+import { company, mapsUrl, postalAddressSchema } from "../lib/company";
+import { turnstileSiteKey } from "../lib/turnstile";
 import "@fontsource-variable/inter/wght.css";
 import "../styles/typography.css";
 import "../styles/global.css";
@@ -29,6 +31,7 @@ interface Props {
 }
 
 const props = Astro.props;
+const turnstileKey = turnstileSiteKey();
 
 // Per-page overrides managed in the admin panel take priority over page defaults
 const seoOverride = await getSeoForPath(Astro.url.pathname);
@@ -58,17 +61,32 @@ const ogImageAbsolute = new URL(ogImage, Astro.site);
 
 const organizationSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Vedha Technologies",
+  // ProfessionalService is a LocalBusiness subtype: unlocks local/knowledge-panel
+  // treatment now that a full street address is published.
+  "@type": ["Organization", "ProfessionalService"],
+  "@id": new URL("/#organization", Astro.site).toString(),
+  name: company.name,
+  legalName: company.legalName,
   url: Astro.site?.toString(),
   logo: new URL("/images/vedha-logo.png", Astro.site).toString(),
+  image: new URL("/og-image.png", Astro.site).toString(),
   description:
-    "Software development company in Dubai building custom web apps, mobile apps, ERP systems and business automation for UAE and GCC businesses.",
-  email: "info@vedha.ae",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Dubai",
-    addressCountry: "AE",
+    "Software development company in Business Bay, Dubai building custom web apps, mobile apps, ERP systems, AI solutions and business automation for UAE and GCC businesses.",
+  email: company.email,
+  telephone: company.phone,
+  address: postalAddressSchema,
+  hasMap: mapsUrl,
+  areaServed: [
+    { "@type": "City", name: "Dubai" },
+    { "@type": "Country", name: "United Arab Emirates" },
+  ],
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    email: company.email,
+    telephone: company.phone,
+    areaServed: "AE",
+    availableLanguage: ["en", "ar"],
   },
 };
 
@@ -140,6 +158,10 @@ const websiteSchema = {
   <script type="application/ld+json" is:inline set:html={JSON.stringify(organizationSchema)} />
   <script type="application/ld+json" is:inline set:html={JSON.stringify(websiteSchema)} />
   <GoogleAnalytics />
+  {turnstileKey && <meta name="turnstile-site-key" content={turnstileKey} />}
+  {turnstileKey && (
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  )}
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to content</a>
